@@ -5,8 +5,8 @@ A Blender 4.3 add-on for authoring **native** Helldivers 2 bone physics: build a
 bones plus a compact physics state machine into an HD2SDK-CommunityEdition ActivePatch.
 
 This repository is the **public showcase**: screenshots, a short demo, usage notes and support
-links. The source code and official builds live in a **private** repository and are not published
-here.
+links. The source code lives in a **private** repository; official builds are published on the
+[releases repository](https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.0) for self-service download.
 
 > Personal use is free. Redistribution and commercial use require written permission from the
 > author. See [License](#license).
