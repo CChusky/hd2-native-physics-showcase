@@ -41,6 +41,8 @@ walkthroughs (Chinese and English, silent and voiced) are distributed with the p
 
 Official builds: <https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.0>
 
+Read the licence first: <https://github.com/CChusky/hd2-native-physics-releases/blob/main/PERSONAL_USE_LICENSE.md>
+
 The release page shows the Personal Use License; downloading a build means you accept it. The
 add-on is free for personal use, and you do **not** need to sponsor anything to download it.
 

@@ -35,6 +35,8 @@
 
 官方构建：<https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.0>
 
+先读许可：<https://github.com/CChusky/hd2-native-physics-releases/blob/main/PERSONAL_USE_LICENSE.md>
+
 发布页会展示个人使用许可；下载即表示接受。插件对个人使用免费，**不需要赞助**即可下载。
 
 用插件制作并发布自己的 HD2 Mod 是明确允许的，不需要额外许可。
