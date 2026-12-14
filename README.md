@@ -37,14 +37,15 @@ here.
 [`trailer.mp4`](trailer.mp4) — 60 seconds, English UI and captions. The full 4 min 42 s
 walkthroughs (Chinese and English, silent and voiced) are distributed with the private project.
 
-## How to get the add-on
+## Download
 
-The add-on is free for personal use. You do **not** need to sponsor anything to get it.
+Official builds: <https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.0>
 
-1. Open an issue on this repository titled `Access request`, and say which language you use.
-2. You receive the Personal Use License, reply that you accept it, and the official build is
-   handed over through a private channel.
-3. Sponsorship is optional and has no effect on eligibility.
+The release page shows the Personal Use License; downloading a build means you accept it. The
+add-on is free for personal use, and you do **not** need to sponsor anything to download it.
+
+Using the add-on to create and publish your own HD2 mods is explicitly allowed and needs no
+permission.
 
 ## Install
 
