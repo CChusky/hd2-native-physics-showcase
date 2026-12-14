@@ -37,7 +37,16 @@ here.
 [`trailer.mp4`](trailer.mp4) — 60 seconds, English UI and captions. The full 4 min 42 s
 walkthroughs (Chinese and English, silent and voiced) are distributed with the private project.
 
-## Install (when you have access)
+## How to get the add-on
+
+The add-on is free for personal use. You do **not** need to sponsor anything to get it.
+
+1. Open an issue on this repository titled `Access request`, and say which language you use.
+2. You receive the Personal Use License, reply that you accept it, and the official build is
+   handed over through a private channel.
+3. Sponsorship is optional and has no effect on eligibility.
+
+## Install
 
 1. In Blender 4.3: Edit → Preferences → Add-ons → Install… and pick the add-on ZIP.
 2. Enable **HD2 Bone Physics**.
